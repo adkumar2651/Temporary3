@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aditya Tech Info</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{
+      font-family:'Poppins',sans-serif;
+      background:radial-gradient(circle at 20% 20%,#000428,#004e92);
+      color:white;overflow-x:hidden;
+    }
+    .navbar{
+      background-color:rgba(0,255,255,0.15);
+      display:flex;justify-content:space-between;align-items:center;
+      padding:15px 40px;border-bottom:1px solid rgba(255,255,255,0.2);
+      backdrop-filter:blur(10px);
+    }
+    .navbar img{height:50px;border-radius:8px}
+    .navlinks{display:flex;gap:25px;list-style:none}
+    .navlinks a{text-decoration:none;color:#fff;font-weight:600;transition:.3s}
+    .navlinks a:hover{color:aqua}
+    section{padding:70px 40px;text-align:center}
+    .hero{
+      height:90vh;display:flex;flex-direction:column;
+      justify-content:center;align-items:center;text-align:center;padding:0 20px;
+    }
+    .hero h1{font-size:3rem;color:aqua;text-shadow:0 0 15px aqua;margin-bottom:20px}
+    .hero p{font-size:1.2rem;max-width:700px;line-height:1.8;color:#d6e6f2}
+    .btn{
+      background-color:aqua;color:black;padding:12px 28px;border:none;border-radius:8px;
+      cursor:pointer;font-size:17px;margin-top:35px;text-decoration:none;font-weight:600;
+      transition:.3s;
+    }
+    .btn:hover{background-color:#00bcd4;color:white}
+    .about, .services, .contact{
+      background-color:rgba(255,255,255,0.05);
+      margin:40px auto;border-radius:15px;padding:30px 20px;
+      max-width:900px;box-shadow:0 4px 20px rgba(0,0,0,0.3);
+      backdrop-filter:blur(10px);
+    }
+    .about h2, .services h2, .contact h2{color:aqua;margin-bottom:15px}
+    .services ul{list-style:none;line-height:1.8;font-size:1.1rem}
+    .contact p{font-size:1.1rem}
+    footer{text-align:center;padding:15px;background-color:rgba(0,255,255,0.1);
+      font-size:14px;color:#bcdfff}
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <a href="index.html"><img src="https://img.freepik.com/premium-vector/ak-logotype-design-company-business-logo_1123549-23.jpg?semt=ais_hybrid&w=740&q=80" alt="Logo"></a>
+    <ul class="navlinks">
+      <li><a href="#about">About Us</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="https://www.instagram.com/adkumar2651" target="_blank">Instagram</a></li>
+    </ul>
+  </nav>
+
+  <section class="hero">
+    <h1>Welcome to Aditya Tech Info 🚀</h1>
+    <p>We provide the latest updates and specifications on trending smartphones with honest insights, so you can make smarter tech choices.</p>
+    <a href="mobiles.html" class="btn">Get Started →</a>
+  </section>
+
+  <section class="about" id="about">
+    <h2>About Us</h2>
+    <p>Aditya Tech Info is a platform made by tech enthusiasts for tech lovers. We focus on giving the latest updates, reviews, and comparisons on the newest smartphones and gadgets in the market.</p>
+  </section>
+
+  <section class="services" id="services">
+    <h2>Our Services</h2>
+    <ul>
+      <li>📱 Detailed smartphone specifications and reviews</li>
+      <li>⚡ Comparison between trending mobile brands</li>
+      <li>💡 Honest opinions and buying guides</li>
+      <li>🌌 Regular tech news and updates</li>
+    </ul>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>📞 <strong>+91 9876543210</strong></p>
+    <p>📧 adityatechinfo@gmail.com</p>
+  </section>
+
+  <footer>© 2025 Aditya Tech Info | All Rights Reserved</footer>
+</body>
+</html>
